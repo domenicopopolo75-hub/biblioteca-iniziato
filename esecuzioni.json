@@ -690,5 +690,143 @@
   "riuscita": true,
   "scartati_poco_pertinenti": 88,
   "terminata": "2026-11-18T10:37:54+00:00"
+ },
+ {
+  "completa": false,
+  "copertura": {
+   "attive": 7,
+   "con_adattatore_attivo": 7,
+   "controllate": 6,
+   "da_implementare": [
+    "liberliber",
+    "wikisource-it",
+    "gallica",
+    "e-rara",
+    "mdz",
+    "rsarchive",
+    "hermetic",
+    "sacred-texts",
+    "iapsop",
+    "cintamani"
+   ],
+   "fallite": 1,
+   "fonti_registrate": 17
+  },
+  "fonti": {
+   "archive": {
+    "nuovi": 69,
+    "stato": "ok",
+    "trovati": 127
+   },
+   "fuocosacro": {
+    "nuovi": 0,
+    "stato": "ok",
+    "trovati": 28
+   },
+   "genoalodge": {
+    "nuovi": 0,
+    "stato": "ok",
+    "trovati": 13
+   },
+   "gutenberg": {
+    "errore": "ErroreRete: https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable",
+    "nuovi": 0,
+    "stato": "fallita",
+    "trovati": 0
+   },
+   "liberaconoscenza": {
+    "nuovi": 0,
+    "stato": "ok",
+    "trovati": 24
+   },
+   "otoitalia": {
+    "nuovi": 0,
+    "stato": "ok",
+    "trovati": 3
+   },
+   "paxpleroma": {
+    "nuovi": 0,
+    "stato": "ok",
+    "trovati": 1
+   }
+  },
+  "gia_in_biblioteca": 6,
+  "gia_proposti": 70,
+  "id": "2026-12-02T02:58:31+00:00",
+  "iniziata": "2026-12-02T02:58:31+00:00",
+  "nuovi": [
+   "2418a6248b7985d9",
+   "6aa3ff437e6f3fa1",
+   "3452ca1af6c75ab1",
+   "f81bd13f805c7c82",
+   "ae1cc2bd0ef34071",
+   "3ab16194bd538e9b",
+   "51f578c8c1212228",
+   "99ee2f1170d2cdc6",
+   "97d0861f5beb882c",
+   "c657d8472b4e1ff4",
+   "b03218a87d71b379",
+   "b68f8e6fb61e1792",
+   "4f13561b072c597f",
+   "b4d262e77c279ba6",
+   "6a7d4e492e2f40ba",
+   "d3754d719eb13fcc",
+   "93931a4b9c510a06",
+   "fef1a9d0dbdf2ac8",
+   "a39dd02c3d752746",
+   "ddfcafb5fa9bc071",
+   "d6cefcac75f424c7",
+   "ea825f2190731102",
+   "2a9753149e5ae239",
+   "b0e1e428e9f847a7",
+   "4c9ae66f8ab7db84",
+   "769937330cbbb123",
+   "41d0cb42e1ec3150",
+   "b9927734365c8c0e",
+   "e4234f949d081b80",
+   "5e7655a455f6d8e1",
+   "9cf9d2e15af8db39",
+   "fd07ba07d67fc5d3",
+   "89e9839cf8c6451d",
+   "483075b0ed0ed949",
+   "b8657f7da7b7a3e1",
+   "3e3f1daac6a168c6",
+   "3b53478e3322c192",
+   "6484d0d011f6467d",
+   "4c439fee23961c5c",
+   "9c75ece98d38c5eb",
+   "e93ab134d90ce573",
+   "9294beb7418c2ad8",
+   "6874ac68099fdf1f",
+   "606b256fca093dd1",
+   "fc9fd6b7bd898cb2",
+   "0fed165bc94f5082",
+   "4cae1ad2a136c6cf",
+   "8feb92c559091091",
+   "ae7d14ad159f9bb8",
+   "ccff7e3941aef0eb",
+   "20de92f42120a627",
+   "28315be2425bb460",
+   "2367e7da4aa6fc07",
+   "61e99a5443ee8820",
+   "c47dd03c5a9e9524",
+   "5f2e3cdc574f0026",
+   "70376500f005a77b",
+   "ad4386306bc1c90f",
+   "6e0ffb81cb173952",
+   "ba875841bba2b922",
+   "727f602e3e3eb30e",
+   "a45e359b7703eba1",
+   "d4ff9120f77592ae",
+   "a72f573fe770b39b",
+   "b96e4e458998a614",
+   "7399e3aff0a96668",
+   "3367c5a8ed7bdd9d",
+   "b689d13db43d20a1",
+   "24287c57cca01dc5"
+  ],
+  "riuscita": true,
+  "scartati_poco_pertinenti": 51,
+  "terminata": "2026-12-02T02:58:55+00:00"
  }
 ]

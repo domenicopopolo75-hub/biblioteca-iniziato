@@ -938,6 +938,33 @@
   "versione": "f23371e4199c3a7e98c977dd36ce0be90b921d7f5c58e44014c2ada1aa952d3d",
   "visto": "2026-11-18T10:37:30+00:00"
  },
+ "0fed165bc94f5082": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "owensawkes",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "0fed165bc94f5082",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "PROJECT INFINITE OUROBOROS",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-306237-project-infinite-ouroboros",
+  "verifica": "catalogo",
+  "versione": "03c20244991e27c1fcd5600a743108ffe1a7c4c1206477d0a12adf3da4dd59bf",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "11f183ee7c75f891": {
   "anno": "1909",
   "argomenti": "alchemy",
@@ -1932,6 +1959,33 @@
   "versione": "74d5e56a52bc2dc7ab203227c11dc4f3f83b688b748909b329c122402dbf18ed",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "20de92f42120a627": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "arvi",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "20de92f42120a627",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Genetic Alchemy: The Endless Rise of the Norm",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-292260-genetic-alchemy-the-endless-rise-of-the-norm",
+  "verifica": "catalogo",
+  "versione": "abc8d494f7e39d915b0e97e1496438e4b4536dca04a2e29cb74180f80c485772",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "20ee6840a924450a": {
   "anno": "1924",
   "argomenti": "hermetic",
@@ -2198,6 +2252,33 @@
   "versione": "2d0e3ba34da62efb01ddc4f4371d3cdd30e98c92e288cbc5decd09f69c9cd789",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "2367e7da4aa6fc07": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Reii",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "2367e7da4aa6fc07",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Samara (Fuits of the Ash Tree)",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-296309-samara-fuits-of-the-ash-tree",
+  "verifica": "catalogo",
+  "versione": "04cf0f7e70f7f6badb746c8ef39bcadcf46d8d6bd816a399181ff0f873e82b72",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "240dcd8710eb26bf": {
   "anno": "",
   "argomenti": "theosophy",
@@ -2224,6 +2305,60 @@
   "verifica": "catalogo",
   "versione": "ade5a524f70f77d38366e501dccbd944fbe0e7b678cff679827f14ed8d844412",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "2418a6248b7985d9": {
+  "anno": "",
+  "argomenti": "hermetic",
+  "autore": "Alejandro Vazquez - Logia Dragon Orion",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "2418a6248b7985d9",
+  "integrale": null,
+  "lingua": "",
+  "motivo": "Corrisponde alla ricerca «hermetic»; file scaricabile da verificare",
+  "punteggio": 4,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Boveda 15 - English Mystic Vault - Dragon Orion",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/santuario-dragon-orion-boveda-15",
+  "verifica": "catalogo",
+  "versione": "8592f77ae7012c022bb7a2841a53fcf39e2f9765219f9e8aabfc6f6a4639441e",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "24287c57cca01dc5": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Ro",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "24287c57cca01dc5",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Thorn in the Garden of Roses",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-289019-the-thorn-in-the-garden-of-roses",
+  "verifica": "catalogo",
+  "versione": "d86bb7393f42e1ec1f9406d25dbb434b51e079c2edde7728c04b3c579cf08040",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "24d1d54ea8fe9799": {
   "anno": "2026",
@@ -2441,6 +2576,33 @@
   "versione": "30d74a249bf124a5b3d87eb8e6aadc52f56a9913d5392794b29feb1d100fb90d",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "28315be2425bb460": {
+  "anno": "2009",
+  "argomenti": "alchemy",
+  "autore": "Phillip Medhurst",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "28315be2425bb460",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Introduction and Notes to the Vignettes by Loutherbourg for the Macklin Bible",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/loutherbourg-macklin-bible-vignettes-introduction",
+  "verifica": "catalogo",
+  "versione": "1f79cea8ae5334ef159d6372ea8c3111ce32fe2d0a34a4450a91bb3f94ac917c",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "283a87676bcae5ca": {
   "anno": "",
   "argomenti": "kabbalah",
@@ -2548,6 +2710,33 @@
   "verifica": "catalogo",
   "versione": "81dab5b5e16425752b4afbdd0d117bd1d0aabeb8bace7a87ec9940d54cb5add6",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "2a9753149e5ae239": {
+  "anno": "1936",
+  "argomenti": "theosophy",
+  "autore": "Rogers, L. W.",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "2a9753149e5ae239",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "New Views Of Reincarnation And Karma",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/new-views-of-reincarnation-and-karma",
+  "verifica": "catalogo",
+  "versione": "708a7fa6fb71961d0ee957e5259ab37be75849afbab87f3599a5aa9d26ad2cba",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "2ae3c5ae0d57c3bd": {
   "anno": "",
@@ -2979,6 +3168,60 @@
   "versione": "3d8adb4b425ddbf778b681c6928cafa03d367e2ac925513a5ba9819b7a9fe7a6",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "3367c5a8ed7bdd9d": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "Vaay",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "3367c5a8ed7bdd9d",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Grand Warlock: My System Gave Me Infinite Classes",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-309875-grand-warlock-my-system-gave-me-infinite-classes",
+  "verifica": "catalogo",
+  "versione": "64f72d3d840c1eb0939c1397c557f4c897270047ec6729c09cd9dc832610ce5d",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "3452ca1af6c75ab1": {
+  "anno": "",
+  "argomenti": "hermetic",
+  "autore": "Otto Sigfrid Reuter",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "3452ca1af6c75ab1",
+  "integrale": null,
+  "lingua": "",
+  "motivo": "Corrisponde alla ricerca «hermetic»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Northern Skylore",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/northern-skylore",
+  "verifica": "catalogo",
+  "versione": "bab4168ea3645deb271ddb988ecbedcf56b69eacb325ab4c09910c2089b399d0",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "347fdb3aedab0bb9": {
   "anno": "",
   "argomenti": "Alchemy -- History Category: History - Ancient; Category: Science - Chemistry/Biochemistry; Category: Philosophy & Ethics; Category: Religion/Spirituality",
@@ -3222,6 +3465,33 @@
   "versione": "11b64ee46f122ce0161b661c249b942eb4e9c0fa38dc3c7ad85092881bf7ccc1",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "3ab16194bd538e9b": {
+  "anno": "2026",
+  "argomenti": "freemasonry",
+  "autore": "Chris Carlin",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "3ab16194bd538e9b",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «freemasonry»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "20261124 On Freemasonry Foments Civil Wars",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/20261124-on-freemasonry-foments-civil-wars",
+  "verifica": "catalogo",
+  "versione": "cd38fb44aa257607b25ad08d0da382f15198f91a437efd5c96cb5299c33adc29",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "3b11a65fbff537b9": {
   "anno": "",
   "argomenti": "rosicrucian",
@@ -3248,6 +3518,33 @@
   "verifica": "catalogo",
   "versione": "24136672bceacd278cd9388fdd5fa8a37b91562f020a98c2b099bb66b718a2e2",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "3b53478e3322c192": {
+  "anno": "2022",
+  "argomenti": "alchemy",
+  "autore": "CloudySky’s",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "3b53478e3322c192",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "A New World",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-240466-a-new-world1",
+  "verifica": "catalogo",
+  "versione": "0aa23771ae565a37d84c5951e9c747fc91a8f2d77c593cb88645b716171545ac",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "3b90593a0d8e7d8d": {
   "anno": "1999",
@@ -3356,6 +3653,33 @@
   "verifica": "catalogo",
   "versione": "f4e637e253af01539cd1222b7daf0c781d693cab34169d37685fb45e283c3ab5",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "3e3f1daac6a168c6": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Epic Panels",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "3e3f1daac6a168c6",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Quintessential Agility Player",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-286581-quintessential-agility-player",
+  "verifica": "catalogo",
+  "versione": "e7f660ff72ef5bd6304a80d67353f899198a453610f8c6f5333c66cd962790ae",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "3f39d9bb5fe2be8a": {
   "anno": "",
@@ -3572,6 +3896,33 @@
   "verifica": "catalogo",
   "versione": "8d4ef73a2e80b24c43568f5e3f0bb795b3cdf0f84d04e27eceee2dc92d0b9463",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "41d0cb42e1ec3150": {
+  "anno": "2026",
+  "argomenti": "gnosticism",
+  "autore": "Noah Bossert",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "41d0cb42e1ec3150",
+  "integrale": null,
+  "lingua": "ger",
+  "motivo": "Corrisponde alla ricerca «gnosticism»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Gnosis",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/gnosis_20261127",
+  "verifica": "catalogo",
+  "versione": "a3266f3c6a2ccba127fb46ae28e31061b95ca61e7ea46d94195f3a6f4e732f81",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "42012ba6684982ef": {
   "anno": "1968",
@@ -3977,6 +4328,33 @@
   "versione": "0506b277941bf6c4691cca73169e65cc1636db53d4bbcd283b507cea144df3a2",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "483075b0ed0ed949": {
+  "anno": "2022",
+  "argomenti": "alchemy",
+  "autore": "emiLuda",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "483075b0ed0ed949",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "El nigromante de Thamn",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-248820-el-nigromante-de-thamn",
+  "verifica": "catalogo",
+  "versione": "2a425f1956f27140c5a1aaed7ea371198f3976eac57fe3769adf185a97098a40",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "485b1cc6ad2e6c19": {
   "anno": "",
   "autore": "",
@@ -4219,6 +4597,33 @@
   "versione": "3b9a122f69e15d77ef707d7c329ad634926a251696ca80f68390e43fcb3e80a4",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "4c439fee23961c5c": {
+  "anno": "",
+  "argomenti": "alchemy",
+  "autore": "",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "4c439fee23961c5c",
+  "integrale": null,
+  "lingua": "",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "C 006 The Alchemy Of The CROSSING, The NULL ZONE, The TR",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/c-006-the-alchemy-of-the-crossing-the-null-zone-the-tr",
+  "verifica": "catalogo",
+  "versione": "0a803fe31639a3ec07e7eeb92d57ba4057ff2a45cd1097ed408bbbe33418cca1",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "4c57382acba8e449": {
   "anno": "",
   "autore": "",
@@ -4244,6 +4649,60 @@
   "verifica": "catalogo",
   "versione": "1b0a975beba96e7119ab433c574165fc865cb2255b91cb91a08c50cffe66117b",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "4c9ae66f8ab7db84": {
+  "anno": "2026",
+  "argomenti": "rosicrucian",
+  "autore": "W. M. Albers",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "4c9ae66f8ab7db84",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «rosicrucian»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "La Tres Sainte Trinosophie",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/la-tres-sainte-trinosophie_202611",
+  "verifica": "catalogo",
+  "versione": "954b77417159012cc056ed92602d06851ca39157b08c8fe16e731483ef53b6ac",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "4cae1ad2a136c6cf": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "Karuruwa",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "4cae1ad2a136c6cf",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Netherbound",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-307758-netherbound",
+  "verifica": "catalogo",
+  "versione": "8668fd2095a68f5df61e9378430ac9bcb3a2b9e3b3c4be7cacc1afb3e570f253",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "4cfebeee43453293": {
   "anno": "1988",
@@ -4377,6 +4836,33 @@
   "verifica": "catalogo",
   "versione": "51ee9cc4d8e0922a120ffe3fa536ba5247a03d57e2ede1b6daf4501ee9f54103",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "4f13561b072c597f": {
+  "anno": "",
+  "argomenti": "theosophy",
+  "autore": "Jeff Behary",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "4f13561b072c597f",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Messenger - 1919 - Theosophical Society Los Angeles",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/the-messenger-1919",
+  "verifica": "catalogo",
+  "versione": "8f365dcccb0f533c26cdf9be8215f0b8c8785f0ca41403b81542c4f0cd6d59f0",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "4f7526747b7c148c": {
   "anno": "1906",
@@ -4645,6 +5131,33 @@
   "verifica": "catalogo",
   "versione": "9691278c10394524f4ecd5f4232e9273aea6f749fb92025a84d81b40c258f37c",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "51f578c8c1212228": {
+  "anno": "2026",
+  "argomenti": "freemasonry",
+  "autore": "Supreme Council of Canada",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "51f578c8c1212228",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «freemasonry»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Proceedings of the Supreme Council of Canada Annual Session for 2026",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/proceedingssccas2026scoc",
+  "verifica": "catalogo",
+  "versione": "ac99d091031dbabf6e62a0109ccb24384076a0f2728483c2a70ecdae27a5199a",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "5204a79787666dff": {
   "anno": "1885",
@@ -5561,6 +6074,60 @@
   "versione": "71e44868d67e6326348065f2e0e0169426f0d570e7c9cd20a4e1c0acf0f30c8d",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "5e7655a455f6d8e1": {
+  "anno": "",
+  "argomenti": "alchemy",
+  "autore": "merovingio 0",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "5e7655a455f6d8e1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "CINEMATIC NECROMANCY",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/hada-peque-ingles-2_202611",
+  "verifica": "catalogo",
+  "versione": "816bef861ee3b078b2ee47f529e5f20de0f2df7bf32e99930643283585832a8f",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "5f2e3cdc574f0026": {
+  "anno": "2022",
+  "argomenti": "alchemy",
+  "autore": "EvilGod_R18",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "5f2e3cdc574f0026",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Seducing the Ladies of my Family",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-242281-seducing-the-ladies-of-my-family",
+  "verifica": "catalogo",
+  "versione": "a5563042fa3a7e10f132cdc376d6702b172c5a9dcdcbc0a8a31b9505106c03f8",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "5fe7af2a7c3ec50b": {
   "anno": "",
   "argomenti": "Theosophy Category: Philosophy & Ethics; Category: Religion/Spirituality",
@@ -5615,6 +6182,33 @@
   "versione": "51cbd2f0927248ba396d542cb3a5f0b91b516d9883bef4ed834f69fa2c221724",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "606b256fca093dd1": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "L.Fatime",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "606b256fca093dd1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Reminiscence",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-276340-reminiscence-lfatime",
+  "verifica": "catalogo",
+  "versione": "255bb67d60f5f667f2883d06df8f8a9932d607516a6d6ce8ab7ee4db34be95b3",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "61cb975ece007f79": {
   "anno": "1988",
   "argomenti": "gnosticism",
@@ -5668,6 +6262,33 @@
   "verifica": "catalogo",
   "versione": "c679782ba247f25ed4f8fb91e030430fac3201a212df036d843b5566e9837230",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "61e99a5443ee8820": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Karurosu",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "61e99a5443ee8820",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Alchemist City",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-253794-alchemist-city",
+  "verifica": "catalogo",
+  "versione": "addedd4a4f16e6a88fe4957c21cd6a59aa2e1c7ec06a528fbb1ad256df5377c9",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "62098d24df28945a": {
   "anno": "",
@@ -5802,6 +6423,33 @@
   "verifica": "catalogo",
   "versione": "44a95f346c75177f832ee8443d0622e9b7c729a92b448bad51d24a139e559bae",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "6484d0d011f6467d": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Karurosu",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "6484d0d011f6467d",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Alchemist City: Night Terrors",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-257287-alchemist-city-night-terrors",
+  "verifica": "catalogo",
+  "versione": "15cd0ea490be442b3a3a53e65a07c447752f1b1ecf2f7a901263578259c5d26f",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "64b17f615604296c": {
   "anno": "",
@@ -6154,6 +6802,33 @@
   "versione": "d44a8fb3460b1cad4b6be4f90d9d55f78b1f294b98be8aeb427827d2c9806353",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "6874ac68099fdf1f": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Katt",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "6874ac68099fdf1f",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "pentagramalchemist",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-261213-pentagramalchemist",
+  "verifica": "catalogo",
+  "versione": "3180c7b69a1967d032633d16cb494d150178b3d3334dc425e28f5913c88c4e14",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "68ed99b3e26e8cdc": {
   "anno": "",
   "autore": "",
@@ -6313,6 +6988,33 @@
   "versione": "3b640c6d5ce88b213fe8d755b584f54a704c6fa30f62bd0f6087339ee2bf5db1",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "6a7d4e492e2f40ba": {
+  "anno": "2000",
+  "argomenti": "theosophy",
+  "autore": "Hannah Newman",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "6a7d4e492e2f40ba",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Rainbow Swastika By Hannah Newman",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/the-rainbow-swastika-by-hannah-newman",
+  "verifica": "catalogo",
+  "versione": "525e633fce0ce4993a3f039a48d54671337466730f87b498fdbb4c0dcd4965ff",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "6a816a14deab68f9": {
   "anno": "",
   "argomenti": "rosicrucian",
@@ -6339,6 +7041,33 @@
   "verifica": "catalogo",
   "versione": "d07f54b024854b3cde42b927ed564419e51086466a6fef55a95237b024c38489",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "6aa3ff437e6f3fa1": {
+  "anno": "2024",
+  "argomenti": "hermetic",
+  "autore": "H.C Eldritch",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "6aa3ff437e6f3fa1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «hermetic»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Deus complex",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-278552-deus-complex",
+  "verifica": "catalogo",
+  "versione": "98f2544ccd319c6718fa25a25de52244cc6d751a2ef047cf014a4ed978fbadc5",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "6b7ae9c292ce0ae2": {
   "anno": "1960",
@@ -6447,6 +7176,60 @@
   "verifica": "catalogo",
   "versione": "b7949a83902f9ce50ee58819d189412b5536599e7e59d47bb7e7858e0916b2e0",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "6e0ffb81cb173952": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "tarmalesh",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "6e0ffb81cb173952",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "LUCEO",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-311190-luceo",
+  "verifica": "catalogo",
+  "versione": "dcb912a4da8e2dd384db254ce0caf7f6f6ba8c46dd97720a10b2a007c9c72b91",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "70376500f005a77b": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "BeaBrie",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "70376500f005a77b",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "A Promise to Lilith",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-254535-a-promise-to-lilith",
+  "verifica": "catalogo",
+  "versione": "5c4be725f292bcf4ed29acafc191f41d96535c16231657a0a1ccccd50dda43b2",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "70893893acec7508": {
   "anno": "",
@@ -6607,6 +7390,60 @@
   "verifica": "catalogo",
   "versione": "75ce970a88f572ae159cb113094a7f82098382eeb365ad90f761e4507d96eed2",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "727f602e3e3eb30e": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Winter Blood",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "727f602e3e3eb30e",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Betting on the Jackal",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-289597-betting-on-the-jackal",
+  "verifica": "catalogo",
+  "versione": "17d0dc835d69ad76ea19fbbab708583a0bbe38cf4f5cfc06aa4f479e6cb4d19c",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "7399e3aff0a96668": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "Browneyed artist",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "7399e3aff0a96668",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Gothic university",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-300725-gothic-university",
+  "verifica": "catalogo",
+  "versione": "9b7a023f0d439e65a347bce8bde6dedce01eadd98ac2b1bae1f8b5cc8a471498",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "73e82fcd9a7859df": {
   "anno": "1918",
@@ -6848,6 +7685,33 @@
   "verifica": "catalogo",
   "versione": "59cae27a47b25af2ca25dffff6e855dbc8a3145a4f288d2a33b038bc5425e939",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "769937330cbbb123": {
+  "anno": "2026",
+  "argomenti": "gnosticism",
+  "autore": "Colin Leslie Dean",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "769937330cbbb123",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «gnosticism»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Devoured by the Binary Meat-Grinder: How Colin Leslie Dean Exposes Reason as an Inescapable Prison More Monstrous Than Sartre Other, or Greek Fate, Shakespearean Madness, or Marlovian Damnation A Tragedy That Makes Gods, Flaws, And Devils Look Merciful)",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tragedy_202611",
+  "verifica": "catalogo",
+  "versione": "122428dd594b933e7405d10ddfcfe0dc700074f8b7362191545cb78f94aada83",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "76c350f345597e15": {
   "anno": "",
@@ -7899,6 +8763,33 @@
   "versione": "624778072736ef9be25406149b1430cc6c81855f588dc085699b21eaf3788ea8",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "89e9839cf8c6451d": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Mic_Mac_Roni",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "89e9839cf8c6451d",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Fury Flame",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-264400-the-fury-flame",
+  "verifica": "catalogo",
+  "versione": "3e4b4f3c41228e057d54970d8d5650b8fba1821449f08eb17f74c51a5ee0de4e",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "8a1f997e03b9cb37": {
   "anno": "1933",
   "argomenti": "theosophy",
@@ -8140,6 +9031,33 @@
   "versione": "5e7915ef043a8892970d96bd6d011e449defaf7a0e7b36652671c7168b7f49b7",
   "visto": "2026-11-18T10:37:30+00:00"
  },
+ "8feb92c559091091": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "M.A.N.U.",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "8feb92c559091091",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Astral Plane",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-293819-astral-plane",
+  "verifica": "catalogo",
+  "versione": "1382135f26596e09ea4489b2b8e24267218ca1dd9d2f0b147c28b1cdfa74ffc3",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "904fe87f22673cca": {
   "anno": "1980",
   "argomenti": "theosophy",
@@ -8302,6 +9220,33 @@
   "versione": "c75c2933fa81aadc239338f4c148122f8ad7f718506a019b1cd8d82c5a450716",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "9294beb7418c2ad8": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Maven Ghostwriters",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "9294beb7418c2ad8",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Narrative Alchemy: Crafting Fiction Masterpieces with Maven Ghostwriters",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-276726-narrative-alchemy-crafting-fiction-masterpieces-with-maven-g",
+  "verifica": "catalogo",
+  "versione": "38c0da82e1b6c017d80d46f1ac8335f8205a4b7a62e31fb5fbc419800158a798",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "92bfb14d85db1acd": {
   "anno": "1916",
   "argomenti": "hermetic",
@@ -8355,6 +9300,33 @@
   "verifica": "catalogo",
   "versione": "51ee57fac577311da1963352e19d28f9af09df6ed5e1bac0bd51b791e578b6c8",
   "visto": "2026-11-18T10:37:30+00:00"
+ },
+ "93931a4b9c510a06": {
+  "anno": "1907",
+  "argomenti": "theosophy",
+  "autore": "Nallaswami Pillai, J. M, 1864-1920",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "93931a4b9c510a06",
+  "integrale": null,
+  "lingua": "tam",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Theosophy of the Kural | Theosophy of the Kural",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/rmrl_35549_1907",
+  "verifica": "catalogo",
+  "versione": "d22047a754e5a3f109653e449968202dc3363c8971b658d467054e76413f1747",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "93fc50eaf9c1f657": {
   "anno": "1951",
@@ -8707,6 +9679,33 @@
   "versione": "2bcd2b11ebdca2e35aede8bbd3df165b8cca6c59dccfe69d5bf3148c727a7d40",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "97d0861f5beb882c": {
+  "anno": "2026",
+  "argomenti": "kabbalah",
+  "autore": "Mathaes Daniels",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "97d0861f5beb882c",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «kabbalah»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Diabolical Grimoire Books I V",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/diabolical-grimoire-books-i-v",
+  "verifica": "catalogo",
+  "versione": "fa0b1e39ee08503f8ac244e3d08f219e73aa84fd299e0f07c81f84101240c9e9",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "97d92d75ff024194": {
   "anno": "",
   "argomenti": "gnosticism",
@@ -8813,6 +9812,33 @@
   "verifica": "catalogo",
   "versione": "77490d46bc893feea472326522a598f05d782fdfe0c32daffb6e4dab3e071d38",
   "visto": "2026-11-18T10:37:30+00:00"
+ },
+ "99ee2f1170d2cdc6": {
+  "anno": "",
+  "argomenti": "freemasonry",
+  "autore": "",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "99ee2f1170d2cdc6",
+  "integrale": null,
+  "lingua": "",
+  "motivo": "Corrisponde alla ricerca «freemasonry»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Transmutation",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/transmutation_202612",
+  "verifica": "catalogo",
+  "versione": "2ffa1c923da68ef006599b6f3908147588cb48e2689a7fdada9a7c139bc39861",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "9a3e01edee0c3899": {
   "anno": "",
@@ -8948,6 +9974,60 @@
   "verifica": "catalogo",
   "versione": "c19e0edbdd39f04f5b2fea879615b0d1bb5dde18d6e055a4533eb7b9cd57a99b",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "9c75ece98d38c5eb": {
+  "anno": "2020",
+  "argomenti": "alchemy",
+  "autore": "Jeremy Umansky",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "9c75ece98d38c5eb",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 4,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Koji Alchemy: Rediscovering the Magic of Mold-Based Fermentation",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/koji-alchemy",
+  "verifica": "catalogo",
+  "versione": "36b202d0b27762955218146a1084748f1267c5057454ec497415c73c29f51b3a",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "9cf9d2e15af8db39": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Yan Yan",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "9cf9d2e15af8db39",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Descension (BL Xianxia) Book 4",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-289937-descension-bl-xianxia-book-4",
+  "verifica": "catalogo",
+  "versione": "3e6a8b75e6fb8fe9a5c272f0c7e0061642271bea6f768a3c48215238b596c451",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "9d0e77abf60e10bb": {
   "anno": "2021",
@@ -9435,6 +10515,33 @@
   "versione": "c7623f2ebfebc7798c77aebc219d39a03c892a49772a52f6b85b77a9921d5277",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "a39dd02c3d752746": {
+  "anno": "1953",
+  "argomenti": "theosophy",
+  "autore": "The Theosophical Research Centre, Corona Trew",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "a39dd02c3d752746",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "This Ordered Universe",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/this-ordered-universe",
+  "verifica": "catalogo",
+  "versione": "036235acb0ac5e6c6cd2e693f5d7103f4bf2d9d6f87e762cd46152693b807237",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "a3ad9879b1326cdb": {
   "anno": "",
   "argomenti": "Theosophy Category: Religion/Spirituality",
@@ -9515,6 +10622,33 @@
   "verifica": "catalogo",
   "versione": "8687a24ffbbb69808c44e0f267109cfc523cb9b225de8794f8a8be7cdcb7577c",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "a45e359b7703eba1": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "ShuraZero",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "a45e359b7703eba1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Immortal CEO's Manual: Managing a Celestial Harem",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-307727-immortal-ceos-manual-managing-a-celestial-harem",
+  "verifica": "catalogo",
+  "versione": "f4fca59e73e39694063a930ab69d97fe4f43c20b0c8de52c1f1b384e061c2d69",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "a4fa6e6570695d30": {
   "anno": "",
@@ -9651,6 +10785,33 @@
   "versione": "730ef50fd37e7e5f188bcd8e7cede6e58578cf0e8cb20dcef7338c840f977a0e",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "a72f573fe770b39b": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Mad Mixer",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "a72f573fe770b39b",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "A Crisopeia de Victoria Harvey",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-284037-crisopeia",
+  "verifica": "catalogo",
+  "versione": "445ad7c38cb0735cf5ca2c769ead2bf7a6199e22991108f3bc610ccb48f6774f",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "a75c36ba2d8a33c9": {
   "anno": "1988",
   "argomenti": "hermetic",
@@ -9732,6 +10893,33 @@
   "versione": "a53df1b7c82acf84a095123b1831a73045f3d9f3f4524f6bf420a3fc561432ed",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "ad4386306bc1c90f": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "JayM",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ad4386306bc1c90f",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Eclipse Era Of The Beast",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-253342-eclipse-era-of-the-beast",
+  "verifica": "catalogo",
+  "versione": "637a72ad629b35b5c5b3202ccdee1826394effa8279ed76e386c16837519c93e",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "ad5549ce17e41a93": {
   "anno": "1988",
   "argomenti": "hermetic",
@@ -9786,6 +10974,33 @@
   "versione": "c43b29b4249aa0f2344e628e8827db8b3cdffa60361a3f8114dcb043fa9c642d",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "ae1cc2bd0ef34071": {
+  "anno": "",
+  "argomenti": "freemasonry",
+  "autore": "T.c. Blackwell",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ae1cc2bd0ef34071",
+  "integrale": null,
+  "lingua": "",
+  "motivo": "Corrisponde alla ricerca «freemasonry»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Delphi Murders Expanded Research With Tarot Appendix 2026 11 22",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/delphi-murders-expanded-research-with-tarot-appendix-2026-11-22",
+  "verifica": "catalogo",
+  "versione": "24aea79ab218dc5ccdf5563df05b859a7ef114073c659870647a862a7af30ea8",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "ae381f5de342ef68": {
   "anno": "",
   "argomenti": "Nostradamus, 1503-1566; Prophecies (Occultism)",
@@ -9839,6 +11054,33 @@
   "verifica": "catalogo",
   "versione": "26679b285560a6ebd5256ee878510ece2e10d25cbd4bef3165c682731465cd07",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "ae7d14ad159f9bb8": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Corwynna",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ae7d14ad159f9bb8",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Valiant Oberon Pendragon and His Less Handsome Sidekick",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-261541-the-valiant-oberon-pendragon-and-his-less-handsome-sidekick",
+  "verifica": "catalogo",
+  "versione": "5894bfe1131c20144990c19c0579c33d8f6eabc31c3e480ffdaf1fdcb38e0f2c",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "af421114d7ecb5e4": {
   "anno": "",
@@ -9975,6 +11217,33 @@
   "versione": "8ca32693acc4b207d9e9a6dc516a3c84c827f0d0fc30463a8ba6cebcac036f55",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "b03218a87d71b379": {
+  "anno": "1997",
+  "argomenti": "kabbalah",
+  "autore": "https://berserker.biz/",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b03218a87d71b379",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «kabbalah»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Prince Of This World (Gregory Klimov_Berserker Books)",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/prince-of-this-world-gregory-klimov-berserker-books-final-version",
+  "verifica": "catalogo",
+  "versione": "22363f7fd0edaa50c396217927d8baa88d75017da2acdcde47bca8a2fd0b26ae",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "b0c917bf0952127a": {
   "anno": "",
   "argomenti": "gnosticism",
@@ -10028,6 +11297,33 @@
   "verifica": "catalogo",
   "versione": "dc42779b7e349fb792f9cabf696275eded0947cba6417b0963c66706b36db1d1",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "b0e1e428e9f847a7": {
+  "anno": "2026",
+  "argomenti": "theosophy",
+  "autore": "Jeremy P. Condick",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b0e1e428e9f847a7",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Alice A. Bailey And The Theosophical Critique",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/alice-a.-bailey-and-the-theosophical-critique",
+  "verifica": "catalogo",
+  "versione": "cf2992a3edff3ed82e1e5fd41e062cb3952921af399b9fa74b445983b6587346",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "b1c531f9aaa54621": {
   "anno": "",
@@ -10298,6 +11594,33 @@
   "versione": "0e38e62688bc40dbc193327030bef3ef71bbd3772e0bba888f11e010d863a586",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "b4d262e77c279ba6": {
+  "anno": "2026",
+  "argomenti": "theosophy",
+  "autore": "Joseph O. Gill",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b4d262e77c279ba6",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Atlantis, Lemuria, Mu, & Lost Continents Library",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/atlantis-lemuria-mu-lost-continents",
+  "verifica": "catalogo",
+  "versione": "03fbf1a6587160c014f6961da08770751d1606df9ee73f73f5664ec7c78d7313",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "b512c14f3c0e87d0": {
   "anno": "1988",
   "argomenti": "gnosticism",
@@ -10405,6 +11728,60 @@
   "versione": "35dbf79d42761ec9d14e898ecca4079d3594c20ae1b885f9df57ca0afa41dc2a",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "b689d13db43d20a1": {
+  "anno": "1925",
+  "argomenti": "alchemy",
+  "autore": "DR. A.S. Raleigh",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b689d13db43d20a1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "THe Science Of Alchemy",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/scienceofalchemy0000unse",
+  "verifica": "catalogo",
+  "versione": "44e601e5196803eeadabcdd7cec29f92d02a3ede6326791661ce05ff452523be",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "b68f8e6fb61e1792": {
+  "anno": "",
+  "argomenti": "theosophy",
+  "autore": "Rogers, L. W.",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b68f8e6fb61e1792",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Karma The Law Of Human Destiny, London",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/karma-the-law-of-human-destiny-london",
+  "verifica": "catalogo",
+  "versione": "0e6c98fa1059e23a5c45b28904b238379a715c8e2e48be6b4a956ecae144eca3",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "b6a0200fc5c89697": {
   "anno": "",
   "argomenti": "Social psychology; Swindlers and swindling; Impostors and imposture; Alchemy; Delusions; Occultism -- Early works to 1900; Investments -- Psychological aspects; Stock exchanges -- Psychological aspects; Hallucinations and illusions; Common fallacies Psychology; Category: History - European; Category",
@@ -10485,6 +11862,87 @@
   "versione": "f25330ac437d2620a82ec85e407356e98ade43c33ec10b9a489a8a363ab403b2",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "b8657f7da7b7a3e1": {
+  "anno": "2025",
+  "argomenti": "alchemy",
+  "autore": "AI",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b8657f7da7b7a3e1",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Writer in Some Kind of Fantasy World",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-299342-the-writer-in-some-kind-of-fantasy-world",
+  "verifica": "catalogo",
+  "versione": "fbe33e310a464292a03e65403edb2fd16afc34a3fac8c0fb84c0cf24ec45f7de",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "b96e4e458998a614": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "Book Of Tammuz",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b96e4e458998a614",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Book Of Tammuz",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-280621-book-of-tammuz",
+  "verifica": "catalogo",
+  "versione": "84387531d1ff4de43b87e2a11245e0878df75ccd43c386c0593af3554dc0d3da",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
+ "b9927734365c8c0e": {
+  "anno": "2026",
+  "argomenti": "gnosticism",
+  "autore": "Noah Bossert",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "b9927734365c8c0e",
+  "integrale": null,
+  "lingua": "ger",
+  "motivo": "Corrisponde alla ricerca «gnosticism»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Gnosis",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/gnosis_20261127_0825",
+  "verifica": "catalogo",
+  "versione": "a3266f3c6a2ccba127fb46ae28e31061b95ca61e7ea46d94195f3a6f4e732f81",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "ba0c175644ccd0e3": {
   "anno": "",
   "argomenti": "Magic; Superstition; Alchemy Chemistry; Category: Essays, Letters & Speeches; Category: History - Other; Category: Philosophy & Ethics",
@@ -10511,6 +11969,33 @@
   "verifica": "catalogo",
   "versione": "4af14eb5ce3e13fbf6f0befab9cf5ea51f4746c97f41813e0026dbf5589ac0b5",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "ba875841bba2b922": {
+  "anno": "2022",
+  "argomenti": "alchemy",
+  "autore": "Lili",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ba875841bba2b922",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "One Thousand Years Old Alchemist",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-245239-one-thousand-years-old-alchemist",
+  "verifica": "catalogo",
+  "versione": "e3832fc9a3de6b0d3b91aa9e8a2d007160bcdb931945a22fa98376e81a60fc13",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "bb1e95b0b52a6474": {
   "anno": "",
@@ -11050,6 +12535,33 @@
   "versione": "ec7f680a877c04cfdbf90b4250958c692341548330e68f86eca5bb5bd6b4ffb0",
   "visto": "2026-11-18T10:37:30+00:00"
  },
+ "c47dd03c5a9e9524": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Ria",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "c47dd03c5a9e9524",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Peculiar Alchemist",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-253050-the-peculiar-alchemist",
+  "verifica": "catalogo",
+  "versione": "8211317895a13a3264d65bbded157ca9afc0aec86e88bac86f2d1b986d3c50d0",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "c4fb58d773b57ad6": {
   "anno": "1973",
   "argomenti": "theosophy",
@@ -11103,6 +12615,33 @@
   "verifica": "catalogo",
   "versione": "735d853ed33fda9996e51903a163449588e6146fea4f296d73618b5b244a5755",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "c657d8472b4e1ff4": {
+  "anno": "2026",
+  "argomenti": "kabbalah",
+  "autore": "переводчик Вениамин Захарин",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "c657d8472b4e1ff4",
+  "integrale": null,
+  "lingua": "rus",
+  "motivo": "Corrisponde alla ricerca «kabbalah»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Ашлаг Каббала начальный уровень",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/ashlag-kabbalah-intro-level-russian",
+  "verifica": "catalogo",
+  "versione": "af5adde9fdf7ed74444ce0edc985b623c62e13a9a45d4a2ab1a6c83726761ae1",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "c667a54032bd288d": {
   "anno": "",
@@ -11641,6 +13180,33 @@
   "versione": "577b60ecf4921e169bcb00592e4e430b4b6ff3254a8f6b3578b7545c1f83a4bf",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "ccff7e3941aef0eb": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Dr. Nab Drug Science",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ccff7e3941aef0eb",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Alchemist's Blunder",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-260114-the-alchemists-blunder",
+  "verifica": "catalogo",
+  "versione": "05bdc6921a2f8b4bd404b40d9b5782ae8857af840dee6d9e06c918deb2e0b861",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "cd3fedb443845c33": {
   "anno": "",
   "argomenti": "kabbalah",
@@ -12019,6 +13585,33 @@
   "versione": "e35b749094e669dc5a50a1ca63cc717be1c81d3163efb599926e26c91f1aa743",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "d3754d719eb13fcc": {
+  "anno": "",
+  "argomenti": "theosophy",
+  "autore": "Dr. Frederick Finch Strong, Jeff Behary",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "d3754d719eb13fcc",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Frederick Finch Strong scrapbook rescanned with white background",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/ffs-new",
+  "verifica": "catalogo",
+  "versione": "bca3a5f25c1ad5ebba5c327fd780da83cf1274a321d64880cc522f1f5dc44697",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "d452b60159b28a6e": {
   "anno": "",
   "argomenti": "kabbalah",
@@ -12072,6 +13665,33 @@
   "verifica": "catalogo",
   "versione": "ec40f8a467928a29b46db2437ff006e527ea40543c0cc04d5837e40568c712c7",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "d4ff9120f77592ae": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "arielbug",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "d4ff9120f77592ae",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "The Killing of a Saint Dove",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-274578-the-killing-of-a-saint-dove",
+  "verifica": "catalogo",
+  "versione": "1c8ef21a00509d80787a8a65248426d0df5fd44a26d7aa84bd0a8203095439ae",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "d58c774fbfec8182": {
   "anno": "",
@@ -12153,6 +13773,33 @@
   "verifica": "catalogo",
   "versione": "8cf7d296dcc37e6899ca5a29326077b1f33b4c519e3a79b9b305509324156cd4",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "d6cefcac75f424c7": {
+  "anno": "1920",
+  "argomenti": "theosophy",
+  "autore": "Rogers, L. W.",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "d6cefcac75f424c7",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Karma The Law Of Human Destiny, Krotona Series",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/karma-the-law-of-human-destiny-krotona-series",
+  "verifica": "catalogo",
+  "versione": "ceedd758cc4b4d36e16dcbcfc01673d52f33bdeac07e23cc63d250c44f166bee",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "d6e44b850e4bdad1": {
   "anno": "2021",
@@ -12718,6 +14365,33 @@
   "versione": "b6efdd45b2b74901a5a01dd41a55af78454a8da83cf76b5c85e37f6ceee41447",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "ddfcafb5fa9bc071": {
+  "anno": "1997",
+  "argomenti": "theosophy",
+  "autore": "https://berserker.biz/",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ddfcafb5fa9bc071",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Moons Myths And Man (H. S. Bellamy_Berserker Books)",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/moons-myths-and-man-h.-s.-bellamy-berserker-books-final-version",
+  "verifica": "catalogo",
+  "versione": "880650c94ddef92d3e54b1754ff63dd665774f3cd70aede40abf7bfbf330fed2",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "ded1f4f3541ce860": {
   "anno": "",
   "argomenti": "kabbalah",
@@ -13012,6 +14686,33 @@
   "verifica": "catalogo",
   "versione": "f0e7856ab55134920807b4061b3245b06d63ad226f7b1ba43bc7d1777d436099",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "e4234f949d081b80": {
+  "anno": "2026",
+  "argomenti": "gnosticism",
+  "autore": "Т.Шамета",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "e4234f949d081b80",
+  "integrale": null,
+  "lingua": "rus",
+  "motivo": "Corrisponde alla ricerca «gnosticism»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Абстрагированный. Том III. Вечный дереализованный. Сад абстракций - Т. Шамета",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/abstragirovannyi-tom-3-vechnyi-derealizovannyi-russian",
+  "verifica": "catalogo",
+  "versione": "a4925701d5cfa5dac6021585458955d647175f608629967c262d5dbde06e724a",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "e4a24d56432a6b80": {
   "anno": "",
@@ -13443,6 +15144,33 @@
   "versione": "80e7bb33bd6c5cd4a714bed8a98d5108921e4758f396e1017fc7c09d05debfc8",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "e93ab134d90ce573": {
+  "anno": "2024",
+  "argomenti": "alchemy",
+  "autore": "CrimsonPetals",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "e93ab134d90ce573",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Tales Of a Shifter (P7) - Child of Sun & Moon",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-276933-tales-of-a-shifter-p7-child-of-sun-moon",
+  "verifica": "catalogo",
+  "versione": "7b8569c8862f37e5f2f268fa2c9e643515451b2fed60835323a610d80bd463ab",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "e99ca6743aeeedbd": {
   "anno": "",
   "argomenti": "Christianity -- Controversial literature; Agnosticism Category: Philosophy & Ethics; Category: Religion/Spirituality",
@@ -13549,6 +15277,33 @@
   "verifica": "catalogo",
   "versione": "c959231801dc4547b4aa11a30777170d3d29843620ca8d3a8bad2be1cf957083",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "ea825f2190731102": {
+  "anno": "",
+  "argomenti": "theosophy",
+  "autore": "Rogers, L. W.",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "ea825f2190731102",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Karma: The Law Of Human Destiny, Theosophy Series",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/karma-the-law-of-human-destiny-theosophy-series",
+  "verifica": "catalogo",
+  "versione": "cc2df17ac76c8cc8f1628223c9717ebb54a59442487046ea10730a57b7418648",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "eaff7f3f745d48f4": {
   "anno": "2019",
@@ -14435,6 +16190,33 @@
   "versione": "b8d15e78e8bc71d1c4832ddd1a3c536d00eee4d1734522c43b416bb2d155c765",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "f81bd13f805c7c82": {
+  "anno": "2026",
+  "argomenti": "hermetic",
+  "autore": "The Logos / Moshe Reed",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "f81bd13f805c7c82",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «hermetic»; file scaricabile da verificare",
+  "punteggio": 4,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "THE MARK OF INITIATION: Cain, Abel, and the Hidden Mystery of the Brothers in Aleister Crowley’s Vision",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/the-mark-of-initiation",
+  "verifica": "catalogo",
+  "versione": "5557a27b3d0e2ead631612bb846bceca0b20df126303caed47285ea37e9187c4",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "f8463c6dada764b2": {
   "anno": "",
   "autore": "",
@@ -14839,6 +16621,33 @@
   "versione": "f6ca6e233c9502797a305198749cff4385b3200f1822fceb31312e9b2fea3862",
   "visto": "2026-11-13T21:54:22+00:00"
  },
+ "fc9fd6b7bd898cb2": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "Inkupenguin",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "fc9fd6b7bd898cb2",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 4,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "MysticEye PI",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-266949-mysticeye-pi",
+  "verifica": "catalogo",
+  "versione": "b13ba9ecef8167904343e816b070d2575d1637877a2a915bedff7b57a01a7bbd",
+  "visto": "2026-12-02T02:58:31+00:00"
+ },
  "fcdfcb93e4dfa9b2": {
   "anno": "",
   "argomenti": "rosicrucian",
@@ -14892,6 +16701,33 @@
   "verifica": "catalogo",
   "versione": "6866e88be34fc252f433eb86dbd48dc05d7b7647939e3c00147485e551226a2b",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "fd07ba07d67fc5d3": {
+  "anno": "2023",
+  "argomenti": "alchemy",
+  "autore": "cardinalchristy",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "fd07ba07d67fc5d3",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «alchemy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "Elf University",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/tapas-io-262270-elf-university",
+  "verifica": "catalogo",
+  "versione": "17c673f93d8c316e098cdb338bf2d3c38c083b9a4645d1607d9c02268f9f9e8f",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "fd2b5e70be3190f6": {
   "anno": "",
@@ -15000,6 +16836,33 @@
   "verifica": "catalogo",
   "versione": "cd7820fcef7b447152046f5a6aa3df1e20997ceaa31e0b1d620896d988cf727f",
   "visto": "2026-11-13T21:54:22+00:00"
+ },
+ "fef1a9d0dbdf2ac8": {
+  "anno": "2026",
+  "argomenti": "theosophy",
+  "autore": "Manly Hall",
+  "dimensione": null,
+  "fonte_id": "archive",
+  "formato": "",
+  "id": "fef1a9d0dbdf2ac8",
+  "integrale": null,
+  "lingua": "eng",
+  "motivo": "Corrisponde alla ricerca «theosophy»; file scaricabile da verificare",
+  "punteggio": 3,
+  "relazione": "",
+  "stato": "proposto",
+  "storia": [
+   {
+    "quando": "2026-12-02T02:58:31+00:00",
+    "stato": "proposto"
+   }
+  ],
+  "titolo": "THE SECRET TEACHINGS OF ALL AGES",
+  "url_download": "",
+  "url_scheda": "https://archive.org/details/the-secret-teachings-of-all-ages_202611",
+  "verifica": "catalogo",
+  "versione": "2db89c4bb01220dde9edceecc4997716532d49af4ff4bee25dfadded6e0531f3",
+  "visto": "2026-12-02T02:58:31+00:00"
  },
  "ffd9dbae989de457": {
   "anno": "",
